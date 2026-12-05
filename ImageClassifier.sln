@@ -5,6 +5,8 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VeriUretici", "VeriUretici\VeriUretici.csproj", "{7995C2CD-5BCB-432C-9823-25AC65A9E932}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageClassifier.Core", "ImageClassifier.Core\ImageClassifier.Core.csproj", "{54D1E752-45D3-4EEB-B5CD-9DE9828452A6}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,18 @@ Global
 		{7995C2CD-5BCB-432C-9823-25AC65A9E932}.Release|x64.Build.0 = Release|Any CPU
 		{7995C2CD-5BCB-432C-9823-25AC65A9E932}.Release|x86.ActiveCfg = Release|Any CPU
 		{7995C2CD-5BCB-432C-9823-25AC65A9E932}.Release|x86.Build.0 = Release|Any CPU
+		{54D1E752-45D3-4EEB-B5CD-9DE9828452A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{54D1E752-45D3-4EEB-B5CD-9DE9828452A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{54D1E752-45D3-4EEB-B5CD-9DE9828452A6}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{54D1E752-45D3-4EEB-B5CD-9DE9828452A6}.Debug|x64.Build.0 = Debug|Any CPU
+		{54D1E752-45D3-4EEB-B5CD-9DE9828452A6}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{54D1E752-45D3-4EEB-B5CD-9DE9828452A6}.Debug|x86.Build.0 = Debug|Any CPU
+		{54D1E752-45D3-4EEB-B5CD-9DE9828452A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{54D1E752-45D3-4EEB-B5CD-9DE9828452A6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{54D1E752-45D3-4EEB-B5CD-9DE9828452A6}.Release|x64.ActiveCfg = Release|Any CPU
+		{54D1E752-45D3-4EEB-B5CD-9DE9828452A6}.Release|x64.Build.0 = Release|Any CPU
+		{54D1E752-45D3-4EEB-B5CD-9DE9828452A6}.Release|x86.ActiveCfg = Release|Any CPU
+		{54D1E752-45D3-4EEB-B5CD-9DE9828452A6}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
