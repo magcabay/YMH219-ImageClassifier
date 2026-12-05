@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ImageClassifier.Core\ImageClassifier.Core.csproj" />
+  </ItemGroup>
+
+  <!-- veri seti programın yanına kopyalanır, böylece "Modeli Eğit" doğrudan çalışır -->
+  <ItemGroup>
+    <Content Include="..\VeriSeti\**\*.png" Link="VeriSeti\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
